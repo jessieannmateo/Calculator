@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="calc-wrapper">
+    <div class="calc-title">Calculator</div>
+
+    <div class="input-row">
+      <div class="field-group">
+        <label for="n1">First number</label>
+        <input type="number" id="n1" placeholder="0" />
+      </div>
+      <div class="field-group">
+        <label for="n2">Second number</label>
+        <input type="number" id="n2" placeholder="0" />
+      </div>
+    </div>
+
+    <div class="ops-grid">
+      <button class="op-btn" id="btnAdd">
+        +<span class="op-label">add</span>
+      </button>
+      <button class="op-btn" id="btnSubtract">
+        −<span class="op-label">sub</span>
+      </button>
+      <button class="op-btn" id="btnMultiply">
+        ×<span class="op-label">mul</span>
+      </button>
+      <button class="op-btn" id="btnDivide">
+        ÷<span class="op-label">div</span>
+      </button>
+    </div>
+
+    <div class="result-row">
+      <div class="field-group">
+        <label for="result">Result</label>
+        <input type="text" id="result" readonly placeholder="—" />
+      </div>
+    </div>
+
+    <button class="clear-btn" id="btnClear">Clear</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
